@@ -15,7 +15,7 @@ I build interactive tools for incident response, AI platform engineering and Fin
 - [Multi-cloud FinOps dashboard](https://amol-saraf-2076.github.io/finops.html) — Review AWS, Azure and GCP spending, flag spikes and model a weekly forecast.
 - [Read-only MCP server](https://github.com/amol-saraf-2076/cloudops-ai/blob/main/BACKEND.md) — Inspect metrics and rollout readiness with optional CloudWatch and Claude on Amazon Bedrock.
 
-[Source and tests](https://github.com/amol-saraf-2076/cloudops-ai) · [AWS Builder Center](https://builder.aws.com/community/@amolsaraf2076) · [Helm on Artifact Hub](https://artifacthub.io/packages/helm/saraf-cloudops/cloudops) · [Grafana dashboard JSON](https://amol-saraf-2076.github.io/cloudops-rollout.json)
+[Hugging Face Space](https://huggingface.co/spaces/amolsaraf2076/cloudops-ai) · [Source and tests](https://github.com/amol-saraf-2076/cloudops-ai) · [AWS Builder Center](https://builder.aws.com/community/@amolsaraf2076) · [Helm on Artifact Hub](https://artifacthub.io/packages/helm/saraf-cloudops/cloudops) · [Grafana dashboard JSON](https://amol-saraf-2076.github.io/cloudops-rollout.json)
 
 ## Project guide
 
