@@ -10,6 +10,17 @@ I support production AWS environments, investigate alerts with CloudWatch and Gr
 
 Start with the [AWS private network module](https://github.com/amol-saraf-2076/terraform-aws-private-network) for infrastructure as code, or follow the [incident review](https://github.com/amol-saraf-2076/cloudops-incident-review) for a shift handover built from monitoring and deployment evidence. These are independent projects using sample data.
 
+## Cloud operations portfolio
+
+[CloudOps Toolkit](https://github.com/amol-saraf-2076/terraform-aws-cloudops-toolkit) connects cost reporting and incident triage in a runnable dashboard. Try the [Docker image](https://hub.docker.com/r/amolsaraf2076/cloudops-toolkit) or explore the [AWS budget module](https://registry.terraform.io/modules/amol-saraf-2076/cloudops-toolkit/aws/latest).
+
+| Project | What you can test | Source |
+| --- | --- | --- |
+| AWS cost optimization | Rank weekly spend changes and export a cost review queue. | [GitHub](https://github.com/amol-saraf-2076/aws-cost-optimization-toolkit) · [GitLab](https://gitlab.com/amol-saraf-2076/aws-cost-optimization-toolkit) |
+| Kubernetes deployment | Test failed readiness probes and recover with Helm rollback. | [GitHub](https://github.com/amol-saraf-2076/kubernetes-deployment-platform) · [GitLab](https://gitlab.com/amol-saraf-2076/kubernetes-deployment-platform) |
+| AI incident analyzer | Generate a local shift handover with optional Claude analysis via Bedrock. | [GitHub](https://github.com/amol-saraf-2076/ai-incident-analyzer) · [GitLab](https://gitlab.com/amol-saraf-2076/ai-incident-analyzer) |
+| DevSecOps release pipeline | Evaluate canary windows, scan containers and generate a CycloneDX SBOM. | [GitHub](https://github.com/amol-saraf-2076/devsecops-pipeline) · [GitLab](https://gitlab.com/amol-saraf-2076/devsecops-pipeline) |
+
 ## AWS infrastructure and operations
 
 | Project | What it demonstrates |
@@ -29,4 +40,3 @@ Start with the [AWS private network module](https://github.com/amol-saraf-2076/t
 | [Backup restore verification](https://github.com/amol-saraf-2076/backup-restore-lab) | Verify recovered file contents against a reference manifest. |
 | [Disaster recovery drills](https://github.com/amol-saraf-2076/dr-drill-scorecard) | Evaluate recovery time and data loss separately. |
 | [Incident review](https://github.com/amol-saraf-2076/cloudops-incident-review) | Combine CloudWatch, API Gateway, Jenkins, SLO and recovery evidence in a shift handover. |
-
