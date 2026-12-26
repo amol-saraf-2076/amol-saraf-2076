@@ -6,6 +6,17 @@ I support production AWS environments, investigate alerts with CloudWatch and Gr
 
 [LinkedIn](https://www.linkedin.com/in/amol-saraf-35402b222) · [GitLab](https://gitlab.com/amol-saraf-2076)
 
+## [CloudOps AI](https://amol-saraf-2076.github.io/#ai)
+
+I build interactive tools for incident response, AI platform engineering and FinOps. Try the browser labs with synthetic data, then explore the optional Python backend.
+
+- [Cloud Operations Copilot](https://amol-saraf-2076.github.io/copilot.html) — Compare Lambda signals and export a handover.
+- [Kubernetes troubleshooter](https://amol-saraf-2076.github.io/kube.html) — Rank possible causes from pod events with a local text classifier.
+- [Multi-cloud FinOps dashboard](https://amol-saraf-2076.github.io/finops.html) — Review AWS, Azure and GCP spending, flag spikes and model a weekly forecast.
+- [Read-only MCP server](https://github.com/amol-saraf-2076/cloudops-ai/blob/main/BACKEND.md) — Inspect metrics and rollout readiness with optional CloudWatch and Claude on Amazon Bedrock.
+
+[Source and tests](https://github.com/amol-saraf-2076/cloudops-ai) · [AWS Builder Center](https://builder.aws.com/community/@amolsaraf2076) · [Helm on Artifact Hub](https://artifacthub.io/packages/helm/saraf-cloudops/cloudops) · [Grafana dashboard JSON](https://amol-saraf-2076.github.io/cloudops-rollout.json)
+
 ## Project guide
 
 Start with the [AWS private network module](https://github.com/amol-saraf-2076/terraform-aws-private-network) for infrastructure as code, or follow the [incident review](https://github.com/amol-saraf-2076/cloudops-incident-review) for a shift handover built from monitoring and deployment evidence. These are independent projects using sample data.
