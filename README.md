@@ -6,6 +6,10 @@ I support production AWS environments, investigate alerts with CloudWatch and Gr
 
 [LinkedIn](https://www.linkedin.com/in/amol-saraf-35402b222) · [GitLab](https://gitlab.com/amol-saraf-2076)
 
+## CloudCost AI · FADC development preview
+
+An independent system integrating FinOps, AI anomaly detection, DevOps validation and AWS/EKS cloud operations. [Explore the public showcase](https://amol-saraf-2076.github.io/cloudcost-ai.html) with three recorded synthetic scenarios, architecture and test evidence. The implementation remains private during development. Estimates are illustrative and no live cloud resources are changed.
+
 ## [CloudOps AI](https://amol-saraf-2076.github.io/#ai)
 
 I build interactive tools for incident response, AI platform engineering and FinOps. Try the browser labs with synthetic data, then explore the optional Python backend.
