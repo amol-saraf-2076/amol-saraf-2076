@@ -8,7 +8,7 @@ I support production AWS environments, investigate alerts with CloudWatch and Gr
 
 ## CloudCost AI · FADC development preview
 
-An independent system integrating FinOps, AI anomaly detection, DevOps validation and AWS/EKS cloud operations. [Explore the public showcase](https://amol-saraf-2076.github.io/cloudcost-ai.html) with three recorded synthetic scenarios, architecture and test evidence. The implementation remains private during development. Estimates are illustrative and no live cloud resources are changed.
+An independent system integrating FinOps, AI anomaly detection, DevOps validation and AWS/EKS cloud operations. [Open FADC - CloudCost AI](https://fadc-cloudcost.pages.dev/) (interactive synthetic demonstration). [Explore the original technical showcase and evidence](https://amol-saraf-2076.github.io/cloudcost-ai.html) with three recorded synthetic scenarios, architecture and test evidence. The implementation remains private during development. Estimates are illustrative and no live cloud resources are changed.
 
 ## [CloudOps AI](https://amol-saraf-2076.github.io/#ai)
 
